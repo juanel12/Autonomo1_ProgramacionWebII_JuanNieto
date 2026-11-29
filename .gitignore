@@ -1,0 +1,21 @@
+# Dependencias y compilación
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Archivos de entorno y logs
+.env
+.env.*
+*.log
+npm-debug.log*
+
+# Editores y sistema operativo
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
+# Archivos temporales de Office y videos pesados (>100 MB límite de GitHub)
+~$*
+*.mp4
